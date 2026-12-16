@@ -2,7 +2,7 @@ import csv
 import copy
 
 def upload_data(path_csv: str):
-    with open(path_csv) as file:
+    with open(path_csv, encoding='cp1252') as file:
         lector = csv.DictReader(file)
         data = list(lector)
 
