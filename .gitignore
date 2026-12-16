@@ -1,0 +1,14 @@
+# Secretos
+.env
+
+# Python y entornos
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter y datos pesados
+.ipynb_checkpoints/
+data/raw/
+*.parquet
+*.pkl
+*.h5
